@@ -1,0 +1,1426 @@
+{
+    "name": "Map",
+    "attributes": {
+        "package": "8-Epilogue"
+    },
+    "children": [
+        {
+            "name": "Filler",
+            "attributes": {},
+            "children": []
+        },
+        {
+            "name": "levels",
+            "attributes": {},
+            "children": [
+                {
+                    "name": "level",
+                    "attributes": {
+                        "alt_music": "",
+                        "ambience": "",
+                        "c": 0,
+                        "cameraOffsetX": 1,
+                        "cameraOffsetY": 0,
+                        "dark": false,
+                        "disableDownTransition": false,
+                        "height": 184,
+                        "music": "",
+                        "musicLayer1": true,
+                        "musicLayer2": true,
+                        "musicLayer3": true,
+                        "musicLayer4": true,
+                        "musicProgress": "",
+                        "name": "lvl_bridge",
+                        "space": false,
+                        "underwater": false,
+                        "whisper": false,
+                        "width": 1008,
+                        "windPattern": "None",
+                        "x": 160,
+                        "y": -88
+                    },
+                    "children": [
+                        {
+                            "name": "triggers",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "cameraOffsetTrigger",
+                                    "attributes": {
+                                        "cameraX": 1,
+                                        "cameraY": 0,
+                                        "height": 208,
+                                        "id": 0,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "width": 72,
+                                        "x": -8,
+                                        "y": -8
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "cameraOffsetTrigger",
+                                    "attributes": {
+                                        "cameraX": -1,
+                                        "cameraY": 0,
+                                        "height": 216,
+                                        "id": 1,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "width": 80,
+                                        "x": 936,
+                                        "y": -16
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "fgtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "innerText": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n-1,-1,-1,36,37,-1,38,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,38\n\n\n\n\n\n\n",
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "fgdecals",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_b.png",
+                                        "x": 964,
+                                        "y": 124
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_a.png",
+                                        "x": 988,
+                                        "y": 76
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_c.png",
+                                        "x": 980,
+                                        "y": 100
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_d.png",
+                                        "x": 928,
+                                        "y": 124
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": -1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_c.png",
+                                        "x": 916,
+                                        "y": 124
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_b.png",
+                                        "x": 16,
+                                        "y": 124
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": -1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_a.png",
+                                        "x": 44,
+                                        "y": 124
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "solids",
+                            "attributes": {
+                                "innerText": "\n\n\n\n\n\n\n\n\n000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011\n000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000111\n000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000111\n000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000111\n000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001111\n000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001111\n000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011111\n113333330000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001113311111111\n111133300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001111111111111\n111113300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001111111111111\n111113000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001111111111111\n111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001111111111\n111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011111111\n111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011111111",
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "entities",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "lamp",
+                                    "attributes": {
+                                        "broken": true,
+                                        "id": 4,
+                                        "originX": 4,
+                                        "originY": 80,
+                                        "x": 968,
+                                        "y": 128
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "bridgeFixed",
+                                    "attributes": {
+                                        "id": 5,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "width": 840,
+                                        "x": 64,
+                                        "y": 128
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "player",
+                                    "attributes": {
+                                        "id": 6,
+                                        "originX": 4,
+                                        "originY": 8,
+                                        "width": 8,
+                                        "x": 16,
+                                        "y": 128
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "bgtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "innerText": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,34,35\n\n\n\n\n\n\n",
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "bgdecals",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_d.png",
+                                        "x": 948,
+                                        "y": 124
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_d.png",
+                                        "x": 24,
+                                        "y": 124
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "bg",
+                            "attributes": {
+                                "innerText": "\n\n\n\n\n\n\n\n\n\n0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001\n0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011\n0011100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011\n0011100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011\n1111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000111\n1111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000111\n1111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011111111111\n1111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011111111111\n0011111100000011100000000000000001110000000000000000000000000000000000000000000000000000000000000000000000000000001111111111\n0001111000000011100000010000111001111000000000000000011100000000001110000000000000000000000000000000000000000000001111111111\n0001111111100011111100011111111111111000000000000011111100000001111110010000000000000000000000000000000000000000000111111111\n0001111111111111111111111111111111111111110000000011111111000001111111110000000000000000000000000000000000000000001111111111\n0000011111111111111111111111111111111111111110000011111111100001111111111100000000000000000000000000000000000000001111111111",
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "objtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "level",
+                    "attributes": {
+                        "alt_music": "",
+                        "ambience": "",
+                        "ambienceProgress": "",
+                        "c": 0,
+                        "cameraOffsetX": 0,
+                        "cameraOffsetY": 0,
+                        "dark": false,
+                        "delayAltMusicFade": false,
+                        "disableDownTransition": false,
+                        "height": 184,
+                        "music": "",
+                        "musicLayer1": true,
+                        "musicLayer2": true,
+                        "musicLayer3": true,
+                        "musicLayer4": true,
+                        "musicProgress": "",
+                        "name": "lvl_inside",
+                        "space": false,
+                        "underwater": false,
+                        "whisper": false,
+                        "width": 320,
+                        "windPattern": "None",
+                        "x": -800,
+                        "y": -176
+                    },
+                    "children": [
+                        {
+                            "name": "triggers",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "fgtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "fgdecals",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "8-epilogue\\table_a.png",
+                                        "x": 164,
+                                        "y": 152
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "solids",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "entities",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "invisibleBarrier",
+                                    "attributes": {
+                                        "height": 8,
+                                        "id": 0,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "width": 136,
+                                        "x": 96,
+                                        "y": 160
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "invisibleBarrier",
+                                    "attributes": {
+                                        "height": 72,
+                                        "id": 1,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "width": 8,
+                                        "x": 88,
+                                        "y": 96
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "invisibleBarrier",
+                                    "attributes": {
+                                        "height": 72,
+                                        "id": 2,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "width": 8,
+                                        "x": 232,
+                                        "y": 96
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "invisibleBarrier",
+                                    "attributes": {
+                                        "height": 8,
+                                        "id": 3,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "width": 136,
+                                        "x": 96,
+                                        "y": 96
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "player",
+                                    "attributes": {
+                                        "id": 4,
+                                        "originX": 4,
+                                        "originY": 8,
+                                        "width": 8,
+                                        "x": 120,
+                                        "y": 160
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "npc",
+                                    "attributes": {
+                                        "id": 5,
+                                        "npc": "granny_08_inside",
+                                        "originX": 8,
+                                        "originY": 16,
+                                        "x": 192,
+                                        "y": 160
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "npc",
+                                    "attributes": {
+                                        "id": 6,
+                                        "npc": "theo_08_inside",
+                                        "originX": 8,
+                                        "originY": 16,
+                                        "x": 168,
+                                        "y": 160
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "bird",
+                                    "attributes": {
+                                        "id": 7,
+                                        "mode": "Sleeping",
+                                        "originX": 8,
+                                        "originY": 16,
+                                        "x": 101,
+                                        "y": 148
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "bgtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "bgdecals",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "8-epilogue\\housebg.png",
+                                        "x": 164,
+                                        "y": 120
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "8-epilogue\\backpack.png",
+                                        "x": 98.78701,
+                                        "y": 151.93602
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "bg",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "objtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "level",
+                    "attributes": {
+                        "alt_music": "",
+                        "ambience": "",
+                        "c": 0,
+                        "cameraOffsetX": 0,
+                        "cameraOffsetY": 0,
+                        "dark": false,
+                        "height": 184,
+                        "music": "",
+                        "musicLayer1": true,
+                        "musicLayer2": true,
+                        "musicLayer3": true,
+                        "musicLayer4": true,
+                        "name": "lvl_outside",
+                        "space": false,
+                        "underwater": false,
+                        "width": 320,
+                        "windPattern": "None",
+                        "x": -160,
+                        "y": -88
+                    },
+                    "children": [
+                        {
+                            "name": "triggers",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "eventTrigger",
+                                    "attributes": {
+                                        "event": "ch8_door",
+                                        "height": 104,
+                                        "id": 0,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "width": 56,
+                                        "x": 176,
+                                        "y": 8
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "fgtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "innerText": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n-1,-1,-1,-1,-1,-1,-1,-1,-1,36\n\n\n-1,-1,-1,-1,-1,-1,36\n\n\n",
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "fgdecals",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_a.png",
+                                        "x": 268,
+                                        "y": 124
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_c.png",
+                                        "x": 304,
+                                        "y": 124
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": -1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_d.png",
+                                        "x": 232,
+                                        "y": 108
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_a.png",
+                                        "x": 36,
+                                        "y": 156
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "solids",
+                            "attributes": {
+                                "innerText": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n000000000033333333333333333111\n000000000033333333333333111111\n0000000000331113333331111111111113333111\n0000000033331113333111111111111111111111\n0000000033311111111111111111111111111111\n0000000333111111111111111111111111111111\n1113333331111111111111111111111111111111\n1113333111111111111111111111111111111111\n1111111111111111111111111111111111111111",
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "entities",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "lamp",
+                                    "attributes": {
+                                        "broken": false,
+                                        "id": 3,
+                                        "originX": 4,
+                                        "originY": 80,
+                                        "x": 32,
+                                        "y": 160
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "wire",
+                                    "attributes": {
+                                        "above": false,
+                                        "id": 4,
+                                        "originX": 4,
+                                        "originY": 4,
+                                        "x": 32,
+                                        "y": 104
+                                    },
+                                    "children": [
+                                        {
+                                            "name": "node",
+                                            "attributes": {
+                                                "x": 128,
+                                                "y": 72
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "wire",
+                                    "attributes": {
+                                        "above": false,
+                                        "id": 5,
+                                        "originX": 4,
+                                        "originY": 4,
+                                        "x": 8,
+                                        "y": 160
+                                    },
+                                    "children": [
+                                        {
+                                            "name": "node",
+                                            "attributes": {
+                                                "x": 32,
+                                                "y": 104
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "player",
+                                    "attributes": {
+                                        "id": 6,
+                                        "originX": 4,
+                                        "originY": 8,
+                                        "width": 8,
+                                        "x": 296,
+                                        "y": 128
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "bgtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "bgdecals",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "0-prologue\\house.png",
+                                        "x": 161,
+                                        "y": 81
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "0-prologue\\axe.png",
+                                        "x": 263,
+                                        "y": 116
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_b.png",
+                                        "x": 220,
+                                        "y": 108
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_d.png",
+                                        "x": 256,
+                                        "y": 124
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": -1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_b.png",
+                                        "x": 296,
+                                        "y": 124
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_c.png",
+                                        "x": 28,
+                                        "y": 156
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "bg",
+                            "attributes": {
+                                "innerText": "\n\n\n\n\n\n\n\n\n\n\n\n00000011\n000001111\n0000011110000000000000000000000110000001\n0000011111100000000000000000011110000111\n0011111111100000000000000000011110011111\n0011111111100000000000000000000000011111\n1111111111\n1111111111\n111111111\n\n",
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "objtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "level",
+                    "attributes": {
+                        "alt_music": "",
+                        "ambience": "",
+                        "c": 0,
+                        "cameraOffsetX": 0,
+                        "cameraOffsetY": 0,
+                        "dark": false,
+                        "disableDownTransition": false,
+                        "height": 184,
+                        "music": "",
+                        "musicLayer1": true,
+                        "musicLayer2": true,
+                        "musicLayer3": true,
+                        "musicLayer4": true,
+                        "musicProgress": "",
+                        "name": "lvl_secret",
+                        "space": false,
+                        "underwater": false,
+                        "whisper": false,
+                        "width": 320,
+                        "windPattern": "None",
+                        "x": 1168,
+                        "y": -88
+                    },
+                    "children": [
+                        {
+                            "name": "triggers",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "fgtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "fgdecals",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "8-epilogue\\nest_front.png",
+                                        "x": 160,
+                                        "y": 120
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_b.png",
+                                        "x": 140,
+                                        "y": 148
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\grass_d.png",
+                                        "x": 176,
+                                        "y": 148
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "solids",
+                            "attributes": {
+                                "innerText": "\n\n\n\n\n\n\n\n0000000000000000000000000000000000000011\n1100000000000000000000000000000000000011\n1100000000000000000000000000000000000011\n1133300000000000000000000000000000000031\n1111300000000000000000000000000000000331\n1111300000000000000000000000000000000331\n1111333300000000000000000000003333333333\n1111133333333000000000000000333333333333\n1111111333333000000000000000333333333333\n1111111333330000000000000000033333333333\n1111111333330000000000000000000333333333\n1111111111330000333333330000000333333333\n1111111111333000333333330033333333333333\n1111111111333333333333333333333333333333\n1111111111113333333333333333333333333333",
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "entities",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "player",
+                                    "attributes": {
+                                        "id": 0,
+                                        "originX": 4,
+                                        "originY": 8,
+                                        "width": 8,
+                                        "x": 32,
+                                        "y": 88
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "flutterbird",
+                                    "attributes": {
+                                        "id": 3,
+                                        "originX": 4,
+                                        "originY": 8,
+                                        "x": 100,
+                                        "y": 159
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "flutterbird",
+                                    "attributes": {
+                                        "id": 4,
+                                        "originX": 4,
+                                        "originY": 8,
+                                        "x": 152,
+                                        "y": 144
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "flutterbird",
+                                    "attributes": {
+                                        "id": 5,
+                                        "originX": 4,
+                                        "originY": 8,
+                                        "x": 160,
+                                        "y": 144
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "flutterbird",
+                                    "attributes": {
+                                        "id": 6,
+                                        "originX": 4,
+                                        "originY": 8,
+                                        "x": 168,
+                                        "y": 144
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "flutterbird",
+                                    "attributes": {
+                                        "id": 7,
+                                        "originX": 4,
+                                        "originY": 8,
+                                        "x": 216,
+                                        "y": 160
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "flutterbird",
+                                    "attributes": {
+                                        "id": 8,
+                                        "originX": 4,
+                                        "originY": 8,
+                                        "x": 200,
+                                        "y": 168
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "invisibleBarrier",
+                                    "attributes": {
+                                        "height": 8,
+                                        "id": 9,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "width": 40,
+                                        "x": 140,
+                                        "y": 146
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "invisibleBarrier",
+                                    "attributes": {
+                                        "height": 16,
+                                        "id": 10,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "width": 8,
+                                        "x": 177,
+                                        "y": 138
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "invisibleBarrier",
+                                    "attributes": {
+                                        "height": 16,
+                                        "id": 11,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "width": 8,
+                                        "x": 136,
+                                        "y": 138
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "bgtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "bgdecals",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\algae_d.png",
+                                        "x": 96,
+                                        "y": 112
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\algae_a.png",
+                                        "x": 240,
+                                        "y": 152
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\algae_e.png",
+                                        "x": 120,
+                                        "y": 152
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\algae_c.png",
+                                        "x": 200,
+                                        "y": 160
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\algae_c.png",
+                                        "x": 180,
+                                        "y": 144
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\algae_c.png",
+                                        "x": 140,
+                                        "y": 144
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\snow_a.png",
+                                        "x": 112,
+                                        "y": 160
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": -1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\snow_j.png",
+                                        "x": 240,
+                                        "y": 152
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\snow_e.png",
+                                        "x": 160,
+                                        "y": 152
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\snow_d.png",
+                                        "x": 12,
+                                        "y": 72
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "8-epilogue\\nest_back.png",
+                                        "x": 160,
+                                        "y": 120
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\snow_a.png",
+                                        "x": 196,
+                                        "y": 160
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\snow_m.png",
+                                        "x": 128,
+                                        "y": 160
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\algae_e.png",
+                                        "x": 292,
+                                        "y": 96
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\algae_c.png",
+                                        "x": 280,
+                                        "y": 104
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\algae_d.png",
+                                        "x": 240,
+                                        "y": 112
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\algae_e.png",
+                                        "x": 220,
+                                        "y": 144
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "decal",
+                                    "attributes": {
+                                        "scaleX": 1,
+                                        "scaleY": 1,
+                                        "texture": "generic\\algae_a.png",
+                                        "x": 96,
+                                        "y": 144
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "bg",
+                            "attributes": {
+                                "innerText": "\n\n\n\n\n\n\n\n0110111\n1111111000000000000000000000000000011111\n1111111100000000000000000000000000111111\n1111111100000000000000000000110000111111\n1111111100110000000000000001111001111111\n1111111111111000000000000011111111111111\n1111111111111000000000000011111111111111\n1111111111111000000000110011111111111111\n1111111111111000000011111111111111111111\n1111111111111100000111111111111111111111\n1111111111111110000111111111111111111111\n1111111111111111000111111111111111111111\n1111111111111111111111111111111111111111\n1111111111111111111111111111111111111111\n1111111111111111111111111111111111111111",
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "objtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Style",
+            "attributes": {},
+            "children": [
+                {
+                    "name": "Backgrounds",
+                    "attributes": {},
+                    "children": [
+                        {
+                            "name": "parallax",
+                            "attributes": {
+                                "alpha": 0.55,
+                                "loopx": true,
+                                "loopy": false,
+                                "scrollx": 0.15,
+                                "scrolly": 0.05,
+                                "texture": "bgs/00/bg0",
+                                "x": -24,
+                                "y": -64
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "parallax",
+                            "attributes": {
+                                "alpha": 0.75,
+                                "loopx": true,
+                                "loopy": false,
+                                "scrollx": 0.2,
+                                "scrolly": 0.08,
+                                "texture": "bgs/00/bg1",
+                                "x": 0,
+                                "y": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "parallax",
+                            "attributes": {
+                                "loopx": true,
+                                "loopy": false,
+                                "scrollx": 0.5,
+                                "scrolly": 0.1,
+                                "texture": "bgs/00/bg2",
+                                "x": 0,
+                                "y": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "parallax",
+                            "attributes": {
+                                "loopx": true,
+                                "loopy": false,
+                                "scrollx": 0.8,
+                                "scrolly": 0.2,
+                                "texture": "bgs/00/bg3",
+                                "x": 0,
+                                "y": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "snowBg",
+                            "attributes": {},
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Foregrounds",
+                    "attributes": {},
+                    "children": [
+                        {
+                            "name": "apply",
+                            "attributes": {
+                                "only": "outside,bridge,secret"
+                            },
+                            "children": [
+                                {
+                                    "name": "parallax",
+                                    "attributes": {
+                                        "loopx": true,
+                                        "loopy": false,
+                                        "scrollx": 1.25,
+                                        "scrolly": 0.25,
+                                        "texture": "bgs/00/fg0",
+                                        "x": -40,
+                                        "y": 1
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "snowFg",
+                                    "attributes": {},
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "parallax",
+                            "attributes": {
+                                "alpha": 0.25,
+                                "blendmode": "additive",
+                                "color": "ffffff",
+                                "loopx": true,
+                                "loopy": true,
+                                "scrollx": 0.5,
+                                "scrolly": 0.5,
+                                "speedx": 4,
+                                "speedy": 4,
+                                "texture": "purplesunset",
+                                "x": 0,
+                                "y": 0
+                            },
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
