@@ -1,5 +1,6 @@
-import markov
 import math
+import os
+import sys
 
 #This file runs A* on a room to determine it's playability.
 #A* has some funky modifications to ensure that the process results in a more realistic path
@@ -11,6 +12,11 @@ import math
 #Notes:
 #grid is [y][x], NOT x,y.
 #All 'loc' values are (for now) lists in the form of [y,x], so as to best match the grid without taking up excess memory
+#positions are stored as Tuples, ie (), not lists, ie [].
+#   this is because only tuples work as dict keys, and we need them to be dict keys
+
+#Big note maybe: Consider implementing a "heatmap" dictionary that tracks how often each step was visited/considered
+#so as to better show how the level was explored
 
 #Custom priority queue implementation. there's prob some in a library right now but i dont wanna deal with avoiding AI rn and i've written it before in C#
 class priorityQueue:
@@ -31,7 +37,7 @@ class priorityQueue:
             self.queue.insert(0, myObj)
         #binary search
         left = 0
-        right = len(self.queue)
+        right = len(self.queue) - 1
         while(True):
             #List fully searched, value is new! place next to L/R
             if(self.queue[left].priority == self.queue[right].priority):
@@ -41,24 +47,29 @@ class priorityQueue:
                     self.queue.insert(right + 1, myObj) #offset needed here
                 break
             #Still searching, set up center value
-            center = (right - left) / 2 + left
+            center = (right + left) // 2 
             centerPrio = self.queue[center].priority
+            #bugtesting? uncomment the below
+            #print(str(left) + "," + str(center) + "," + str(right) + ";" + str(value))
             #Continue searching list
             if(value < centerPrio): #To the left
-                right = center
+                #we should -1 to remove center, but we default to the center-left on evens, 
+                #so we can't subtract 1 without causing right to be less then left when 2 nodes left
+                right = center 
             elif(value > centerPrio): #To the right
-                left = center
+                #Add 1 to remove center from options.
+                left = center + 1
             else: #the same! Found it :)
                 self.queue.insert(center, myObj)
                 break
 
     #Pop top of queue (ie lowest/best priority)
     def pop(self):
-        return self.queue.pop[0]
+        return self.queue.pop(0)
 
     #Pop bottom of queue (ie highest/worst priority)
     def popEnd(self):
-        return self.queue.pop[len(self.queue) - 1]
+        return self.queue.pop(len(self.queue) - 1)
 
     #helper function that tells if the queue is empty
     def isEmpty(self):
@@ -81,10 +92,10 @@ def aStar(startPos, endPos, grid):
     #In case I/we don't remember what this stuff does:
     #cameFrom reports for each position (the key) where it came from (the value)
     cameFrom = dict()
-    cameFrom.Add(startPos, None) #None means we've hit the start
+    cameFrom[startPos] = None #None means we've hit the start
     #costSoFar reports for each position (the key) the cost to reach that point
     costSoFar = dict()
-    cameFrom.Add(startPos, 0) #no cost because we just started
+    costSoFar[startPos] = 0 #no cost because we just started
     #The above 2 dicts will have new values added, AND previous values updated to match new better values as we explore
 
     while(not toVisit.isEmpty()):
@@ -103,16 +114,18 @@ def aStar(startPos, endPos, grid):
         currNeighbors = gridNeighbors(currObj.loc, grid)
         #Loop through them
         for next in currNeighbors:
-            #Add a skip for impassable blocks later
-            newCost = costSoFar[currObj.loc] + 1; #Plus 1 because you travel 1 space. TODO: add diff number for diagonals maybe?
+            #If grid isn't air, skip this neighbor
+            if(next[2] != "0"):
+                continue
+            newCost = costSoFar[currObj.loc] + next[1] #next[1] contains distance between next and currobj
             #If next neighbor is new, or if it's a closer location then a previous calculation, add to priorityqueue
-            if(not next in costSoFar or newCost < costSoFar[next]):
-                costSoFar[next] = newCost
+            if(not (next[0] in costSoFar) or newCost < costSoFar[next[0]]):
+                costSoFar[next[0]] = newCost
                 newPriority = newCost
                 #TODO; Add ability to switch out heuristic system based on user input/function parameter
-                newPriority += baseAStarHeuristic(next, currObj)
-                toVisit.add(next,newPriority)
-                cameFrom[next] = currObj.loc
+                newPriority += baseAStarHeuristic(next[0], currObj)
+                toVisit.add(next[0],newPriority)
+                cameFrom[next[0]] = currObj.loc
 
     #Check if we were able to reach endPosition
     if(not endPos in cameFrom):
@@ -126,23 +139,59 @@ def aStar(startPos, endPos, grid):
 
     while(cameFrom[currentSpot] != None):
         currentSpot = cameFrom[currentSpot]
-        path.insert(0,endPos)
+        path.insert(0,currentSpot)
 
     return path
 
 
 #Gets neighbors on the grid (horizontal, vertical, and diagonal) of position
-def gridNeighbors(position, grid):
+def gridNeighbors(pos, grid):
     neighbors = []
     for x in range(-1,2):
-        if(x < 0 or x >= len(grid[0])):
+        x2 = x + pos[1]
+        if(x2 < 0 or x2 >= len(grid[0])):
             continue
         for y in range(-1,2):
+            y2 = y + pos[0]
             if(not (x == 0 and y == 0)):
-                if(y < 0 or y >= len(grid)):
+                if(y2 < 0 or y2 >= len(grid)):
                     continue
-                neighbors.append([y,x]) #y,x to match grid order
+                #determine exact distance between neighbor and pos
+                #don't need to square x and y because they're always 1
+                distance = math.sqrt(abs(x) + abs(y))
+                neighbors.append(((y2,x2), distance, grid[y2][x2])) #y,x to match grid order
+    return neighbors
 
 #Basic A* heuristic
 def baseAStarHeuristic(next, currObj):
-    return math.sqrt(math.fabs(next.x - currObj.x) + math.fabs(next.y - currObj.y))
+    #reminder: x=1,y=0
+    return math.sqrt(math.fabs(next[1] - currObj.loc[1]) + math.fabs(next[0] - currObj.loc[0]))
+
+#This function is stolen from main, since I can't grab it without running main
+#ideally the load/save rooms functions will have a dedicated file...
+#But i don't want to mess up the other's work, so I'll run that by them first after running this
+def load_room(path):
+    grid = []
+    with open(path) as f:
+        for line in f:
+            line = line.strip()
+            if line != "":
+                grid.append(list(line))
+    return grid
+
+#Tester code for when this is ran
+if(sys.argv[0] == 'aStar.py'):
+    print("You're running Ashton's A* right now! This is for testing purposes currently...")
+    if(len(sys.argv) <= 1 or type(sys.argv[1]) != str):
+        print("Please add a room path when running this! (and the subfolder afterwards maybe, default is 'outputs')")
+    else:
+        #default to outputs folder. otehrwise, use 2 as folder
+        subfolder = "outputs"
+        if(len(sys.argv) > 2 and type(sys.argv[1]) == str):
+            subfolder = sys.argv[2]
+        print(os.path.join(subfolder,sys.argv[1]))
+        testRoom = load_room(os.path.join(subfolder,sys.argv[1]))
+        #print(testRoom)
+        start = (len(testRoom) - 1,0) #bottom left
+        end = (0,len(testRoom[0]) - 1) #top right
+        print(aStar(start,end,testRoom))
