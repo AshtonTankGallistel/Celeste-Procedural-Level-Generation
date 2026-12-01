@@ -2,6 +2,8 @@ import math
 import os
 import sys
 
+from roomDisplay import draw_room_with_path
+
 #This file runs A* on a room to determine it's playability.
 #A* has some funky modifications to ensure that the process results in a more realistic path
 
@@ -194,4 +196,7 @@ if(sys.argv[0] == 'aStar.py'):
         #print(testRoom)
         start = (len(testRoom) - 1,0) #bottom left
         end = (0,len(testRoom[0]) - 1) #top right
-        print(aStar(start,end,testRoom))
+        result = aStar(start,end,testRoom)
+        print(result)
+
+        draw_room_with_path(testRoom, result, os.path.join("outputs\\aStar", sys.argv[1] + ".png"))
