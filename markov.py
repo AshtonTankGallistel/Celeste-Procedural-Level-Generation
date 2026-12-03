@@ -112,11 +112,21 @@ def backtrack(grid, positions, i, table, all_tiles, neighbors, depth):
     return False
 
 
-def generate(table, all_tiles, mask, width, height, depth, empty="0"):
+# start is a real room (or None): its first 2 rows and 2 columns are copied in as the edges
+# of the new room. those tiles are never picked, they are only the starting context, and
+# leaving them all empty makes the new room mostly empty too
+def generate(table, all_tiles, mask, width, height, depth, empty="0", start=None):
     neighbors = get_neighbors(mask)
     grid = []
     for y in range(height):
         grid.append([empty] * width)
+
+    if start is not None:
+        # if the real room is smaller than the new one, the rest of the edges stay empty
+        for y in range(min(height, len(start))):
+            for x in range(min(width, len(start[y]))):
+                if x < 2 or y < 2:
+                    grid[y][x] = start[y][x]
 
     info = {"unseen": 0, "fixed": 0, "random": 0}
     positions = get_positions(width, height)
