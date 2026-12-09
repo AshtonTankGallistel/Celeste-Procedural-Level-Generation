@@ -21,7 +21,8 @@ from roomDisplay import draw_room_with_path
 #Big note maybe: Consider implementing a "heatmap" dictionary that tracks how often each step was visited/considered
 #so as to better show how the level was explored
 
-CHOICESHUFFLE = True
+USECELESTEASTAR = True
+#CHOICESHUFFLE = True #Tied to CelesteA* being true
 CHOICESHUFFLERANGE = 5
 
 SPIKE_SYMBOLS = "^v<>"
@@ -74,7 +75,7 @@ class priorityQueue:
 
     #Pop top of queue (ie lowest/best priority)
     def pop(self):
-        if(not CHOICESHUFFLE):
+        if(not USECELESTEASTAR):
             return self.queue.pop(0)
         else:
             return self.queue.pop(random.randint(0, min(len(self.queue) - 1, CHOICESHUFFLERANGE - 1)))
@@ -137,7 +138,10 @@ def aStar(startPos, endPos, grid):
                 costSoFar[next[0]] = newCost
                 newPriority = newCost
                 #TODO; Add ability to switch out heuristic system based on user input/function parameter
-                newPriority += CelesteAStarHeuristic(currObj, next[0], currObj, grid)
+                if USECELESTEASTAR:
+                    newPriority += CelesteAStarHeuristic(currObj, next[0], currObj, grid)
+                else:
+                    newPriority += baseAStarHeuristic(currObj, next[0], currObj, grid)
                 toVisit.add(next[0],newPriority)
                 cameFrom[next[0]] = currObj.loc
 
