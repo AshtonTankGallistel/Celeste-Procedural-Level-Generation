@@ -1,0 +1,514 @@
+{
+    "name": "Map",
+    "attributes": {
+        "package": "LevelFormatRef"
+    },
+    "children": [
+        {
+            "name": "Filler",
+            "attributes": {},
+            "children": [
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 23,
+                        "w": 30,
+                        "x": 0,
+                        "y": -23
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 23,
+                        "w": 32,
+                        "x": 30,
+                        "y": -46
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 23,
+                        "w": 30,
+                        "x": 62,
+                        "y": -69
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 23,
+                        "w": 17,
+                        "x": 92,
+                        "y": -92
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 25,
+                        "w": 37,
+                        "x": 168,
+                        "y": -128
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 16,
+                        "w": 26,
+                        "x": 291,
+                        "y": -198
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 23,
+                        "w": 16,
+                        "x": 417,
+                        "y": -238
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 23,
+                        "w": 28,
+                        "x": 377,
+                        "y": -261
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 13,
+                        "w": 32,
+                        "x": 413,
+                        "y": -274
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 13,
+                        "w": 5,
+                        "x": 445,
+                        "y": -251
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 33,
+                        "w": 13,
+                        "x": 470,
+                        "y": -335
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 16,
+                        "w": 7,
+                        "x": 419,
+                        "y": -351
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 12,
+                        "w": 52,
+                        "x": 426,
+                        "y": -376
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 9,
+                        "w": 2,
+                        "x": 251,
+                        "y": -137
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 23,
+                        "w": 1,
+                        "x": 130,
+                        "y": -174
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 23,
+                        "w": 2,
+                        "x": 44,
+                        "y": 0
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 23,
+                        "w": 19,
+                        "x": 51,
+                        "y": 0
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 23,
+                        "w": 7,
+                        "x": 149,
+                        "y": -92
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 23,
+                        "w": 1,
+                        "x": 331,
+                        "y": -182
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 40,
+                        "w": 40,
+                        "x": 211,
+                        "y": -231
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 33,
+                        "w": 6,
+                        "x": 251,
+                        "y": -231
+                    },
+                    "children": []
+                },
+                {
+                    "name": "rect",
+                    "attributes": {
+                        "h": 10,
+                        "w": 4,
+                        "x": 415,
+                        "y": -307
+                    },
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "levels",
+            "attributes": {},
+            "children": [
+                {
+                    "name": "level",
+                    "attributes": {
+                        "alt_music": "",
+                        "ambience": "",
+                        "ambienceProgress": "",
+                        "c": 0,
+                        "cameraOffsetX": 0,
+                        "cameraOffsetY": 0,
+                        "dark": false,
+                        "disableDownTransition": false,
+                        "height": 184,
+                        "music": "",
+                        "musicLayer1": true,
+                        "musicLayer2": true,
+                        "musicLayer3": true,
+                        "musicLayer4": true,
+                        "musicProgress": "",
+                        "name": "basicLevel",
+                        "space": false,
+                        "underwater": false,
+                        "whisper": false,
+                        "width": 320,
+                        "windPattern": "None",
+                        "x": 0,
+                        "y": 0
+                    },
+                    "children": [
+                        {
+                            "name": "triggers",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "fgtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "fgdecals",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "solids",
+                            "attributes": {
+                                "innerText": "\n00777744333333377333777\n00777744444433377333777\n00777744444400077333777\n00077740000777777333777\n00077744777777777333777\n00077777777777777333777\n00077777777777777333777\n00000000000000003330777\n00000000000000000000777\n00000000000000000000000\n00000000000000000000000\n00000000040000000000000\n00000000000000000000000\n00000000000000000000000\n00000000000000000000000\n00000000000000000000000\n00000000000000000000000\n00000000000000000000000\n00000000000000000000000\n03300000000000000000000\n00000000000000000000000\n00000000000000000000000\n77777777777777777777777",
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "entities",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": [
+                                {
+                                    "name": "spikesUp",
+                                    "attributes": {
+                                        "id": 0,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "type": "default",
+                                        "width": 16,
+                                        "x": 16,
+                                        "y": 16
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "spikesUp",
+                                    "attributes": {
+                                        "id": 1,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "type": "default",
+                                        "width": 8,
+                                        "x": 80,
+                                        "y": 80
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "spikesUp",
+                                    "attributes": {
+                                        "id": 2,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "type": "default",
+                                        "width": 24,
+                                        "x": 136,
+                                        "y": 112
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "spikesUp",
+                                    "attributes": {
+                                        "id": 3,
+                                        "originX": 0,
+                                        "originY": 0,
+                                        "type": "default",
+                                        "width": 72,
+                                        "x": 240,
+                                        "y": 168
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "bgtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "bgdecals",
+                            "attributes": {
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "bg",
+                            "attributes": {
+                                "innerText": "\n00777744333333377333777\n00777744444433377333777\n00777744444400077333777\n00077740000777777333777\n00077744777777777333777\n00077777777777777333777\n00077777777777777333777\n00000000000000003330777\n00000000000000000000777\n00000000000000000000000\n00000000000000000000000\n00000000040000000000000\n00000000000000000000000\n00000000000000000000000\n00000000000000000000000\n00000000000000000000000\n00000000000000000000000\n00000000000000000000000\n00000000000000000000000\n03300000000000000000000\n00000000000000000000000\n00000000000000000000000\n77777777777777777777777",
+                                "offsetX": 0,
+                                "offsetY": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "objtiles",
+                            "attributes": {
+                                "exportMode": 0,
+                                "offsetX": 0,
+                                "offsetY": 0,
+                                "tileset": "Scenery"
+                            },
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Style",
+            "attributes": {},
+            "children": [
+                {
+                    "name": "Backgrounds",
+                    "attributes": {},
+                    "children": [
+                        {
+                            "name": "parallax",
+                            "attributes": {
+                                "loopx": true,
+                                "loopy": false,
+                                "scrollx": 0.03,
+                                "scrolly": 0.03,
+                                "texture": "bgs/01/bg0",
+                                "x": -100,
+                                "y": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "parallax",
+                            "attributes": {
+                                "loopx": true,
+                                "loopy": false,
+                                "scrollx": 0.08,
+                                "scrolly": 0.04,
+                                "texture": "bgs/01/bg1",
+                                "x": 0,
+                                "y": -30
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "parallax",
+                            "attributes": {
+                                "loopx": true,
+                                "loopy": false,
+                                "scrollx": 0.1,
+                                "scrolly": 0.1,
+                                "texture": "bgs/01/bg2",
+                                "x": 0,
+                                "y": -50
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "parallax",
+                            "attributes": {
+                                "loopx": true,
+                                "loopy": false,
+                                "scrollx": 0.12,
+                                "scrolly": 0.12,
+                                "texture": "bgs/00/bg2",
+                                "x": 0,
+                                "y": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "parallax",
+                            "attributes": {
+                                "loopx": true,
+                                "loopy": false,
+                                "scrollx": 0.15,
+                                "scrolly": 0.15,
+                                "texture": "bgs/00/bg3",
+                                "x": 0,
+                                "y": 0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "snowBg",
+                            "attributes": {},
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Foregrounds",
+                    "attributes": {},
+                    "children": [
+                        {
+                            "name": "snowFg",
+                            "attributes": {},
+                            "children": []
+                        },
+                        {
+                            "name": "parallax",
+                            "attributes": {
+                                "alpha": 0.25,
+                                "blendmode": "additive",
+                                "color": "ffffff",
+                                "loopx": true,
+                                "loopy": true,
+                                "scrollx": 0.5,
+                                "scrolly": 0.5,
+                                "speedx": 4,
+                                "speedy": 4,
+                                "texture": "purplesunset",
+                                "x": 0,
+                                "y": 0
+                            },
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
