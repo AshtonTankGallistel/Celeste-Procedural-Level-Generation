@@ -1,6 +1,7 @@
 import math
 import os
 import sys
+import random
 
 from roomDisplay import draw_room_with_path
 
@@ -19,6 +20,12 @@ from roomDisplay import draw_room_with_path
 
 #Big note maybe: Consider implementing a "heatmap" dictionary that tracks how often each step was visited/considered
 #so as to better show how the level was explored
+
+CHOICESHUFFLE = True
+CHOICESHUFFLERANGE = 5
+
+SPIKE_SYMBOLS = "^v<>"
+AOI_RANGE = 2
 
 #Custom priority queue implementation. there's prob some in a library right now but i dont wanna deal with avoiding AI rn and i've written it before in C#
 class priorityQueue:
@@ -67,7 +74,10 @@ class priorityQueue:
 
     #Pop top of queue (ie lowest/best priority)
     def pop(self):
-        return self.queue.pop(0)
+        if(not CHOICESHUFFLE):
+            return self.queue.pop(0)
+        else:
+            return self.queue.pop(random.randint(0, min(len(self.queue) - 1, CHOICESHUFFLERANGE - 1)))
 
     #Pop bottom of queue (ie highest/worst priority)
     def popEnd(self):
@@ -99,6 +109,8 @@ def aStar(startPos, endPos, grid):
     costSoFar = dict()
     costSoFar[startPos] = 0 #no cost because we just started
     #The above 2 dicts will have new values added, AND previous values updated to match new better values as we explore
+    #heatmap tracks how many times each position has been visited
+    #heatmap = [[0 for x in grid[y]] for y in grid]
 
     while(not toVisit.isEmpty()):
         #Get next obj
@@ -125,7 +137,7 @@ def aStar(startPos, endPos, grid):
                 costSoFar[next[0]] = newCost
                 newPriority = newCost
                 #TODO; Add ability to switch out heuristic system based on user input/function parameter
-                newPriority += baseAStarHeuristic(next[0], currObj)
+                newPriority += CelesteAStarHeuristic(currObj, next[0], currObj, grid)
                 toVisit.add(next[0],newPriority)
                 cameFrom[next[0]] = currObj.loc
 
@@ -147,6 +159,7 @@ def aStar(startPos, endPos, grid):
 
 
 #Gets neighbors on the grid (horizontal, vertical, and diagonal) of position
+#returned list is (position tuple, distance from neighbor, grid type value)
 def gridNeighbors(pos, grid):
     neighbors = []
     for x in range(-1,2):
@@ -165,9 +178,80 @@ def gridNeighbors(pos, grid):
     return neighbors
 
 #Basic A* heuristic
-def baseAStarHeuristic(next, currObj):
+def baseAStarHeuristic(last, next, currObj, grid):
     #reminder: x=1,y=0
     return math.sqrt(math.fabs(next[1] - currObj.loc[1]) + math.fabs(next[0] - currObj.loc[0]))
+
+#Specialized A* heuristic
+def CelesteAStarHeuristic(last, next, currObj, grid):
+    #madeline jump height is three, dash distance is 6, combined 9
+    #climb height is 12ish?
+    #horizontal jump distance is 6
+
+    #Important note: only add, never subtract. that way we always get the best path possible
+
+    #default value
+    value = math.sqrt(math.fabs(next[1] - currObj.loc[1]) + math.fabs(next[0] - currObj.loc[0]))
+
+    #weights aren't actually specified... so i guesstimated
+
+    #go-up penalty
+    #check if last spot y is lower then next spot y
+    if(last.loc[0] < next[0]):
+        value += 0.5
+    elif(last.loc[0] == next[0]):
+        value += 0.1
+    #if going down then +0. not actually done for obvious reasons lol
+
+    #Area of Interest check
+    closestObjDistance = AOI_RANGE * AOI_RANGE #Higher distance then possible within range, discourages exploring isolated zones
+    #closestBadObjDistance = math.inf Not currently used, but consider adding to account for spikes
+    endEarly = False
+    for y in range(-AOI_RANGE, AOI_RANGE + 1):
+        if(next[0] + y < 0 or next[0] + y >= len(grid)):
+            continue
+        if endEarly:
+            break
+        for x in range(-AOI_RANGE, AOI_RANGE + 1):
+            if(next[1] + x < 0 or next[1] + x >= len(grid[0])):
+                continue
+            tempObj = grid[next[0] + y][next[1] + x]
+            #Check if the spot is a safe tile. If it is, check if it's the closest one!
+            if(tempObj != 0 and not tempObj in SPIKE_SYMBOLS):
+                cODContender = math.sqrt(math.fabs(next[1] - x) + math.fabs(next[0] - y))
+                if(cODContender < closestObjDistance):
+                    closestObjDistance = cODContender
+                    if(closestObjDistance == 1): #can't be closer then 1. end early if so to save time!
+                        endEarly = True
+                        break
+    value += closestObjDistance
+    
+
+    #Below check for heights should be:
+    #---P---
+    #--CCC--
+    #-CCCCC-
+    #CCCCCCC
+    #JUMPHEIGHT = 3 #constant, height of pyramid check
+    #jumpStart = -1 #left edge of pyramid
+    #jumpEnd = -1 #right edge of pyramid
+    #safeJump = False
+    #for y in range(-1,JUMPHEIGHT + 1, -1):
+    #    if(next[1][0] + y < 0): #stop check when hitting bottom of grid
+    #        break
+    #    for x in range(jumpStart, jumpEnd):
+    #        blockPos = (next[1][0] + y, next[1][1] + x) #spot we're checking
+    #        blockVal = grid[blockPos[0],blockPos[1]]
+    #        if blockVal != "0" and not blockVal in SPIKE_SYMBOLS: #if a safe block
+    #            #Check block right above! if air, we're good!
+    #            if grid[blockPos[0] + 1,blockPos[1]] == "0":
+    #                safeJump = True
+    #                break
+    #Realized halfway through writing the above that the OG paper went with a way simpler solution. saving this for a possible re-iteration instead
+        
+
+
+    return value
 
 #This function is stolen from main, since I can't grab it without running main
 #ideally the load/save rooms functions will have a dedicated file...
